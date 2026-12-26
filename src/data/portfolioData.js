@@ -1,0 +1,446 @@
+// Central portfolio data file.
+// All portfolio copy, links, projects, journey timeline, and achievements live here.
+// Any button or link with an empty string ("") is automatically hidden in the UI.
+
+export const portfolioData = {
+  seo: {
+    title: "Rishab Mishra — Full-Stack, Mobile & Gen AI Developer",
+    description:
+      "Portfolio of Rishab Mishra, B.Tech CSE student in Prayagraj, India, building full-stack web applications, Flutter mobile apps, and Generative AI solutions.",
+  },
+
+  profile: {
+    name: "Rishab Mishra",
+    firstName: "Rishab",
+    lastName: "Mishra",
+    initials: "RM",
+    shortHandle: "RISHAB >>",
+    badgeText: "Open to Internships",
+    locationEyebrow: "PRAYAGRAJ, INDIA · UIT PRAYAGRAJ",
+    title: "Full-Stack, Mobile & Gen AI Developer",
+    tagline:
+      "B.Tech Computer Science student crafting full-stack web platforms, Flutter mobile apps, and Generative AI solutions.",
+    photoUrl: "/profile.jpg",
+    photoAlt: "Portrait of Rishab Mishra",
+    resumeUrl: "https://www.icloud.com/iclouddrive/02fwR4cRsWvmpwL8poDMIGrpg",
+    idCard: {
+      headerLabel: "DEVELOPER ID",
+      yearTag: "2028",
+      roleLabel: "FULL-STACK · MOBILE · GEN AI",
+      subLabel: "UIT PRAYAGRAJ · B.TECH CSE",
+      credentialsLine: "GDG WINNER · IBM · ALFIDO TECH",
+      barcodeLabel: "> DEV · ID · 2028",
+      calloutTitle: "B.TECH CSE · EXPECTED 2028",
+      calloutBody: "Full-Stack, Flutter & Generative AI — open for software development internships.",
+    },
+    achievementChips: [
+      "GDG Vibe Coding Hackathon Winner",
+      "IBM Virtual Intern",
+      "Void Hacks 7.0",
+    ],
+  },
+
+  navigation: [
+    { label: "About", href: "#about" },
+    { label: "Skills", href: "#skills" },
+    { label: "Projects", href: "#projects" },
+    { label: "Journey", href: "#journey" },
+    { label: "Achievements", href: "#achievements" },
+    { label: "Contact", href: "#contact" },
+  ],
+
+  marqueeTech: [
+    "JAVA",
+    "PYTHON",
+    "JAVASCRIPT",
+    "SQL",
+    "HTML5",
+    "CSS3",
+    "NODE.JS",
+    "EXPRESS.JS",
+    "REST APIS",
+    "FLUTTER",
+    "DART",
+    "MONGODB",
+    "SUPABASE",
+    "FIREBASE",
+    "GEMINI API",
+    "CLOUDINARY",
+    "GIT",
+    "GITHUB",
+  ],
+
+  about: {
+    sectionCode: "01 / 06",
+    sectionEyebrow: "ENGINEERING IDENTITY",
+    headline: "ENGINEERED FOR REAL-WORLD",
+    headlineAccent: "SOLUTIONS.",
+    story: [
+      "Motivated B.Tech Computer Science & Engineering student at United Institute of Technology, Naini, Prayagraj (expected 2028, 70% current aggregate), with a strong foundation in front-end, full-stack, and Flutter mobile development and a keen interest in Generative AI.",
+      "Skilled in Java, Python, and modern web technologies, I combine hands-on internship delivery across Alfido Tech, UIT, and IBM with national-level hackathon wins and competitive programming.",
+    ],
+    highlights: [
+      {
+        label: "Full-Stack & Gen AI",
+        detail: "Built and deployed BodyLanguage.ai, Coaching Center ERP Portal, and Affiliate Webstore.",
+      },
+      {
+        label: "Mobile Engineering",
+        detail: "Designed cross-platform Flutter experiences backed by Firebase, Supabase, and real-time APIs.",
+      },
+      {
+        label: "Hackathon & Coding Recognition",
+        detail: "Winner at GDG Vibe Coding Hackathon and competitor at GeeksforGeeks & Void Hacks 7.0.",
+      },
+    ],
+    lookingFor:
+      "Software Development Internships & Entry-Level SWE Roles — applying strong problem-solving skills to build reliable full-stack, mobile, and Generative AI software.",
+    quickFacts: [
+      { label: "LOCATION", value: "Prayagraj, Uttar Pradesh, India" },
+      { label: "DEGREE", value: "B.Tech CSE — UIT Prayagraj (2028)" },
+      { label: "FOCUS", value: "Full-Stack · Flutter · Gen AI" },
+      { label: "HONORS", value: "Winner — GDG Vibe Coding Hackathon" },
+      { label: "GITHUB", value: "github.com/rishabh200504" },
+      { label: "EMAIL", value: "rishabmishra8737@gmail.com" },
+    ],
+    sidebarStats: [
+      { value: "70%", label: "B.TECH CURRENT AGGREGATE" },
+      { value: "3", label: "COMPLETED INTERNSHIPS" },
+      { value: "WINNER", label: "GDG VIBE CODING HACKATHON" },
+    ],
+  },
+
+  skills: {
+    sectionCode: "02 / 06",
+    sectionEyebrow: "TECHNICAL STACK",
+    groups: [
+      {
+        number: "01",
+        category: "Languages",
+        countLabel: "4 TECHNOLOGIES",
+        icon: "code",
+        items: ["Java", "Python", "JavaScript", "SQL"],
+      },
+      {
+        number: "02",
+        category: "Web",
+        countLabel: "5 TECHNOLOGIES",
+        icon: "globe",
+        items: ["HTML", "CSS", "Node.js", "Express.js", "REST APIs"],
+      },
+      {
+        number: "03",
+        category: "Mobile",
+        countLabel: "1 TECHNOLOGY",
+        icon: "smartphone",
+        items: ["Flutter"],
+      },
+      {
+        number: "04",
+        category: "Concepts & Tools",
+        countLabel: "5 TECHNOLOGIES",
+        icon: "wrench",
+        items: [
+          "Generative AI",
+          "Data Structures & Algorithms",
+          "Mobile Application Development",
+          "Git",
+          "GitHub",
+        ],
+      },
+    ],
+  },
+
+  projects: {
+    sectionCode: "03 / 06",
+    sectionEyebrow: "FEATURED ENGINEERING WORK",
+    items: [
+      {
+        number: "01",
+        title: "BodyLanguage.ai",
+        featured: true,
+        badge: "FEATURED",
+        subtitle: "AI-POWERED MULTIMODAL INTERVIEW ANALYZER",
+        visualType: "bodylanguage",
+        description:
+          "Built an AI-powered, multimodal body-language analyzer that evaluates posture, gestures, and expressions to deliver actionable feedback and help users prepare for interviews.",
+        features: [
+          "Posture, gesture & expression evaluation",
+          "Google Gemini API multimodal engine",
+          "Serverless Netlify Functions + MongoDB",
+        ],
+        tech: [
+          "Node.js",
+          "Express.js",
+          "Google Gemini API (@google/genai)",
+          "MongoDB",
+          "Netlify",
+          "Netlify Functions",
+          "dotenv",
+        ],
+        githubUrl: "",
+        liveUrl: "https://bodylanguageai.netlify.app/",
+      },
+      {
+        number: "02",
+        title: "Coaching Center ERP Portal",
+        featured: false,
+        badge: "FULL-STACK + MOBILE",
+        subtitle: "STUDENT & ADMIN ACADEMIC OPERATIONS",
+        visualType: "coaching",
+        description:
+          "Built a full-featured portal with separate student and admin modules — admins create quizzes and mock tests while students attempt them — with integrated attendance tracking and marks management.",
+        features: [
+          "Separate admin & student modules",
+          "Quizzes, mock tests, attendance & marks",
+          "Flutter mobile app + Nodemailer alerts",
+        ],
+        tech: [
+          "Node.js",
+          "Express.js",
+          "MongoDB (Mongoose)",
+          "HTML5",
+          "CSS3",
+          "Vanilla JS",
+          "Flutter (Dart)",
+          "Supabase (Auth + PostgreSQL)",
+          "Nodemailer",
+        ],
+        githubUrl: "",
+        liveUrl: "https://coaching-center-erp.onrender.com/pages/login.html",
+      },
+      {
+        number: "03",
+        title: "Affiliate Webstore",
+        featured: false,
+        badge: "FULL-STACK WEB APP",
+        subtitle: "PRODUCT CATALOG & CLOUD MEDIA PIPELINE",
+        visualType: "affiliate",
+        description:
+          "A full-stack affiliate store web application for managing and showcasing products, complete with cloud-based image hosting, MongoDB persistence, and custom authentication middleware.",
+        features: [
+          "Dedicated MongoDB product schema",
+          "Cloudinary multipart image optimization",
+          "Auth-protected admin routes & actions",
+        ],
+        tech: [
+          "Node.js",
+          "Express.js",
+          "MongoDB",
+          "Cloudinary",
+          "Multipart Form-Data (busboy / multer)",
+          "dotenv",
+        ],
+        githubUrl: "",
+        liveUrl: "https://affiliate-store-1-5805.onrender.com/",
+      },
+      {
+        number: "04",
+        title: "Smart City App",
+        featured: false,
+        badge: "CONCEPT",
+        isConcept: true,
+        subtitle: "CIVIC SERVICES, SOS ALERTS & ROUTING",
+        visualType: "smartcity",
+        description:
+          "Designed a cross-platform Flutter application concept integrating urban services, real-time SOS alerts, live civic issue tracking, emergency hospital/police routing, and weather updates.",
+        features: [
+          "Real-time SOS alerts & FCM notifications",
+          "OpenStreetMap (OSRM) emergency routing",
+          "Live civic issue tracking & Cloudinary photos",
+        ],
+        tech: [
+          "Flutter (Dart)",
+          "Firebase Authentication",
+          "Cloud Firestore",
+          "Firebase Cloud Messaging (FCM)",
+          "Geolocator",
+          "OpenStreetMap (OSRM)",
+          "Open-Meteo",
+          "Cloudinary",
+        ],
+        githubUrl: "",
+        liveUrl: "",
+      },
+    ],
+  },
+
+  journey: {
+    sectionCode: "04 / 06",
+    sectionEyebrow: "EDUCATION & INTERNSHIPS",
+    items: [
+      {
+        period: "2024 – 2028 (EXPECTED)",
+        type: "EDUCATION",
+        title: "Bachelor of Technology (B.Tech), Computer Science & Engineering",
+        organization: "United Institute of Technology, Naini, Prayagraj",
+        highlight: "Current Aggregate: 70%",
+        bullets: [
+          "Building a strong foundation in front-end, full-stack, Flutter mobile app development, Data Structures & Algorithms, and Generative AI.",
+        ],
+      },
+      {
+        period: "24 JUNE – 27 AUGUST 2026",
+        type: "INTERNSHIP",
+        title: "Virtual Intern",
+        organization: "IBM",
+        highlight: "",
+        bullets: [
+          "Completed a guided, real-world project under the mentorship of IBM professionals.",
+          "Practiced industry-standard development approaches and end-to-end project delivery.",
+        ],
+      },
+      {
+        period: "NOVEMBER – DECEMBER 2025",
+        type: "INTERNSHIP",
+        title: "Frontend Developer Intern",
+        organization: "Alfido Tech",
+        highlight: "",
+        bullets: [
+          "Developed and styled responsive front-end interfaces, translating designs into functional, user-friendly components.",
+          "Applied problem-solving across real-world development workflows to build features and resolve UI issues.",
+        ],
+      },
+      {
+        period: "AUGUST 2025",
+        type: "INTERNSHIP",
+        title: "Summer Intern",
+        organization: "United Institute of Technology (UIT)",
+        highlight: "",
+        bullets: [
+          "Collaborated on campus-led technical initiatives, contributing to development tasks and internal tooling.",
+          "Reinforced core programming and software engineering concepts through practical, project-based work.",
+        ],
+      },
+      {
+        period: "2024",
+        type: "EDUCATION",
+        title: "Senior Secondary (Class XII)",
+        organization: "HLP Maharishi V Inter College, Naini, Prayagraj",
+        highlight: "",
+        bullets: [],
+      },
+      {
+        period: "2022",
+        type: "EDUCATION",
+        title: "Secondary (Class X)",
+        organization: "Maharishi Vidya Mandir, Naini, Prayagraj",
+        highlight: "",
+        bullets: [],
+      },
+    ],
+  },
+
+  achievements: {
+    sectionCode: "05 / 06",
+    sectionEyebrow: "VERIFIED CREDENTIALS & HONORS",
+    featured: {
+      badge: "KEY HIGHLIGHT · HACKATHON WIN",
+      title: "Winner — GDG Vibe Coding Hackathon",
+      detail: "Recognized as Winner at the GDG Vibe Coding Hackathon.",
+    },
+    items: [
+      {
+        number: "01",
+        category: "CERTIFICATION",
+        issuer: "MICROSOFT",
+        title: "Microsoft DP-800 Certification",
+        detail: "Verified Credential",
+      },
+      {
+        number: "02",
+        category: "CERTIFICATION",
+        issuer: "IBM",
+        title: "IBM Full-Stack Software Developer",
+        detail: "Professional certification.",
+      },
+      {
+        number: "03",
+        category: "CERTIFICATION",
+        issuer: "NASSCOM",
+        title: "NASSCOM EDA Certification",
+        detail: "Verified Credential",
+      },
+      {
+        number: "04",
+        category: "CERTIFICATION",
+        issuer: "INFOSYS",
+        title: "Infosys Springboard",
+        detail: "Course completion and examinations.",
+      },
+      {
+        number: "05",
+        category: "CERTIFICATION",
+        issuer: "EY & MICROSOFT",
+        title: "EY & Microsoft AI Skills Passport",
+        detail: "Completed general, employability, and technology modules.",
+      },
+      {
+        number: "06",
+        category: "SIMULATION",
+        issuer: "FORAGE",
+        title: "British Airways Virtual Job Simulation",
+        detail: "Completed Simulation",
+      },
+      {
+        number: "07",
+        category: "COMPETITION",
+        issuer: "SVVV, INDORE",
+        title: "Void Hacks 7.0",
+        detail: "Certificate of Appreciation (national-level hackathon).",
+      },
+      {
+        number: "08",
+        category: "COMPETITION",
+        issuer: "GEEKSFORGEEKS",
+        title: "Codex Coding Competition",
+        detail: "Competitive programming.",
+      },
+      {
+        number: "09",
+        category: "COMPETITION",
+        issuer: "GEEKSFORGEEKS",
+        title: "Syntax Clash",
+        detail: "Algorithmic problem-solving.",
+      },
+    ],
+  },
+
+  contact: {
+    sectionCode: "06 / 06",
+    topLabel: "06 / 06 · OPEN FOR OPPORTUNITIES",
+    locationLabel: "PRAYAGRAJ, INDIA · INTERNSHIPS & ENTRY-LEVEL ROLES",
+    eyebrow: "GET IN TOUCH",
+    headline: "LET'S BUILD RELIABLE",
+    headlineAccent: "SOFTWARE.",
+    description:
+      "Actively seeking software development internships and entry-level opportunities in full-stack web, Flutter mobile apps, and Generative AI. Copy my email directly or connect below.",
+    email: "rishabmishra8737@gmail.com",
+    links: [
+      {
+        label: "LinkedIn",
+        href: "https://www.linkedin.com/in/rishab-mishra-46b405322?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+        icon: "linkedin",
+        variant: "navy",
+      },
+      {
+        label: "Resume",
+        href: "https://www.icloud.com/iclouddrive/02fwR4cRsWvmpwL8poDMIGrpg",
+        icon: "file",
+        variant: "white",
+      },
+      {
+        label: "GitHub",
+        href: "https://github.com/rishabh200504",
+        icon: "github",
+        variant: "white",
+      },
+      {
+        label: "LeetCode",
+        href: "https://leetcode.com/u/Rishab0405/",
+        icon: "code",
+        variant: "white",
+      },
+    ],
+  },
+};

@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #f7f8fa;
+    --bg-card: #ffffff;
+    --navy-ink: #0b192e;
+    --navy-surface: #11223d;
+    --blue-accent: #1d4ed8;
+    --blue-accent-hover: #1e40af;
+    --blue-tint: #eff6ff;
+  }
+
+  html {
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    scroll-padding-top: 5.5rem;
+    background-color: var(--bg-canvas);
+    color: var(--navy-ink);
+  }
+
+  ::selection {
+    background-color: #1d4ed8;
+    color: #ffffff;
+  }
+}
+
+.font-display {
+  font-family: "Barlow Condensed", "Inter", system-ui, sans-serif;
+  letter-spacing: -0.015em;
+}
+
+.font-mono-label {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Subtle architectural graph paper background */
+.bg-editorial-grid {
+  background-color: #f7f8fa;
+  background-image:
+    linear-gradient(to right, rgba(11, 25, 46, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 25, 46, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Crisp editorial card & button borders with hard navy offset shadows */
+.editorial-card {
+  background-color: #ffffff;
+  border: 2px solid #0b192e;
+  box-shadow: 4px 4px 0px #0b192e;
+}
+
+.editorial-btn {
+  border: 2px solid #0b192e;
+  box-shadow: 3px 3px 0px #0b192e;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.editorial-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #0b192e;
+}
+
+.editorial-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #0b192e;
+}
+
+/* Continuous marquee animation */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 28s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .editorial-btn:hover,
+  .editorial-btn:active {
+    transform: none;
+  }
+}
